@@ -1,0 +1,10 @@
+venv/
+artifacts/raw/
+artifacts/processed/
+artifacts/model/
+artifacts/weights/
+artifacts/model_checkpoint/
+guns_object_detection.egg-info/
+mlruns/
+tensorboard_logs/
+logs/
